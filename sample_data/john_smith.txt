@@ -1,0 +1,20 @@
+John Smith
+Email: john.smith@email.com | Phone: 555-123-4567
+
+SUMMARY
+Experienced Software Engineer with 5 years of experience in data science and machine learning.
+Proficient in Python, TensorFlow, and SQL. Strong background in developing ML models and data pipelines.
+
+SKILLS
+Technical: Python, TensorFlow, PyTorch, Machine Learning, SQL, MySQL, PostgreSQL, AWS, Docker, Git
+Soft Skills: Communication, Teamwork, Problem-solving
+
+EXPERIENCE
+Senior Software Engineer - Tech Corp
+- Developed machine learning models using Python and TensorFlow
+- Built data pipelines using SQL and AWS
+- Deployed models using Docker containers
+- Collaborated with cross-functional teams
+
+EDUCATION
+Bachelor of Science in Computer Science

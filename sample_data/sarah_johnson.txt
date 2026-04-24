@@ -1,0 +1,19 @@
+Sarah Johnson
+Email: sarah.j@email.com | Phone: 555-987-6543
+
+SUMMARY
+Data Scientist with 3 years of experience in predictive modeling and data analysis.
+Expert in Python, R, and machine learning algorithms.
+
+SKILLS
+Technical: Python, R, Machine Learning, Deep Learning, SQL, MongoDB, Tableau
+Soft Skills: Analytical thinking, Communication
+
+EXPERIENCE
+Data Scientist - Data Solutions Inc
+- Built predictive models using Python and scikit-learn
+- Performed data analysis and visualization
+- Worked with MongoDB and SQL databases
+
+EDUCATION
+Master's in Data Science

@@ -1,0 +1,19 @@
+Mike Chen
+Email: mike.chen@email.com
+
+SUMMARY
+Full Stack Developer with 4 years of experience in web development.
+Proficient in JavaScript, React, Node.js, and MongoDB.
+
+SKILLS
+Technical: JavaScript, React, Node.js, MongoDB, HTML, CSS, Git
+Soft Skills: Leadership, Time management
+
+EXPERIENCE
+Full Stack Developer - WebTech
+- Developed web applications using React and Node.js
+- Managed MongoDB databases
+- Used Git for version control
+
+EDUCATION
+Bachelor's in Computer Engineering

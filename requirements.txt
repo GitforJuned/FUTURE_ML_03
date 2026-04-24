@@ -1,0 +1,11 @@
+# Resume Screening System - Requirements
+spacy
+nltk
+scikit-learn
+pandas
+numpy
+python-docx
+pdfplumber
+matplotlib
+seaborn
+jupyter

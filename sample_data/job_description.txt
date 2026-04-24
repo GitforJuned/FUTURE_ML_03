@@ -1,0 +1,22 @@
+Software Engineer - Data Science Team
+
+We are looking for a talented Software Engineer to join our Data Science team.
+
+Required Skills:
+- Must have: Python, Machine Learning, TensorFlow or PyTorch
+- Experience with SQL and databases (MySQL, PostgreSQL)
+- Strong programming skills in Java or C++
+- Experience with cloud platforms (AWS or Azure)
+- Knowledge of Docker and Kubernetes
+- Familiarity with Git and CI/CD pipelines
+
+Preferred Qualifications:
+- Experience with big data technologies (Spark, Hadoop)
+- Knowledge of REST APIs and GraphQL
+- Strong communication and teamwork skills
+- Experience with Agile methodologies
+
+Requirements:
+- Bachelor's degree in Computer Science or related field
+- Minimum 3+ years of experience in software development
+- Experience with data analysis and visualization
